@@ -1,0 +1,1438 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, sans-serif;
+    background: #f5f6fa;
+    color: #17172f;
+}
+
+
+/*  SIDEBAR */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 240px;
+    height: 100vh;
+
+    background: #17172f;
+    color: white;
+
+    padding: 20px 15px;
+
+    box-shadow: 5px 0 20px rgba(23, 23, 47, 0.12);
+}
+
+
+/* LOGO */
+
+.logo {
+    text-align: center;
+    padding: 15px 0 30px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.logo h2 {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.logo p {
+    font-size: 12px;
+    margin-top: 5px;
+    color: #b9b7d9;
+}
+
+
+/*  MENU */
+
+.menu {
+    margin-top: 25px;
+}
+
+.menu a {
+    display: block;
+
+    color: #e9e8f5;
+    text-decoration: none;
+
+    padding: 13px 15px;
+    margin-bottom: 8px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    transition: all 0.25s ease;
+}
+
+.menu a:hover {
+    background: rgba(108, 99, 255, 0.15);
+    color: white;
+
+    transform: translateX(3px);
+}
+
+.menu a.active {
+    background: #6c63ff;
+    color: white;
+
+    box-shadow: 0 6px 16px rgba(108, 99, 255, 0.28);
+}
+
+
+/* ========================================
+   MAIN AREA
+======================================== */
+
+.main {
+    margin-left: 240px;
+    min-height: 100vh;
+}
+
+
+/* ========================================
+   TOPBAR
+======================================== */
+
+.topbar {
+    height: 70px;
+
+    background: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 30px;
+
+    border-bottom: 1px solid #ececf3;
+
+    box-shadow: 0 2px 12px rgba(23, 23, 47, 0.05);
+}
+
+.topbar h2 {
+    color: #17172f;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.user {
+    color: #6b6b82;
+    font-size: 14px;
+}
+
+.user strong {
+    color: #17172f;
+}
+
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.content {
+    padding: 30px;
+}
+
+.page-title {
+    margin-bottom: 25px;
+}
+
+.page-title h1 {
+    font-size: 27px;
+    color: #17172f;
+    font-weight: 700;
+}
+
+.page-title p {
+    color: #77778c;
+    margin-top: 7px;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   DASHBOARD CARDS
+======================================== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+
+    padding: 22px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ededf4;
+
+    box-shadow: 0 5px 18px rgba(23, 23, 47, 0.06);
+
+    transition: all 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 25px rgba(23, 23, 47, 0.10);
+}
+
+.card-title {
+    color: #77778c;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    color: #17172f;
+    font-size: 29px;
+    font-weight: 700;
+}
+
+.card p {
+    color: #10b981;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* ========================================
+   SECTION
+======================================== */
+
+.section {
+    margin-top: 30px;
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ededf4;
+
+    box-shadow: 0 5px 18px rgba(23, 23, 47, 0.06);
+}
+
+.section h2 {
+    color: #17172f;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+
+/* ========================================
+   TABLE
+======================================== */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: left;
+
+    padding: 10px;
+
+    border-bottom: 1px solid #ededf3;
+}
+
+th {
+    color: #fcfcfc;
+
+    background: #000000;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+td {
+    color: #68687d;
+    font-size: 14px;
+}
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #faf9ff;
+}
+
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.btn {
+    display: inline-block;
+
+    padding: 10px 17px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #6c63ff;
+    color: white;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+.btn:hover {
+    background: #5548e8;
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 5px 12px rgba(108, 99, 255, 0.25);
+}
+
+
+/* ========================================
+   EDIT BUTTON
+======================================== */
+
+.btn-edit {
+    background: #6c63ff;
+}
+
+.btn-edit:hover {
+    background: #5548e8;
+}
+
+/* ========================================
+   EDIT MODAL
+======================================== */
+
+.modal-overlay {
+    display: none;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(23, 23, 47, 0.60);
+
+    z-index: 9999;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+
+/* ========================================
+   MODAL BOX
+======================================== */
+
+.modal-box {
+    width: 650px;
+    max-width: 100%;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 14px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.20);
+
+    animation: modalOpen 0.25s ease;
+}
+
+
+/* ========================================
+   MODAL ANIMATION
+======================================== */
+
+@keyframes modalOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(-20px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* ========================================
+   MODAL HEADER
+======================================== */
+
+.modal-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 20px 24px;
+
+    border-bottom: 1px solid #ededf4;
+
+    background: #faf9ff;
+}
+
+.modal-header h2 {
+    color: #17172f;
+
+    font-size: 21px;
+
+    margin: 0;
+}
+
+.modal-header p {
+    color: #85859a;
+
+    font-size: 13px;
+
+    margin-top: 4px;
+}
+
+
+/* ========================================
+   CLOSE BUTTON
+======================================== */
+
+.modal-close {
+    border: none;
+
+    background: transparent;
+
+    color: #77778c;
+
+    font-size: 28px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    width: 35px;
+    height: 35px;
+
+    border-radius: 7px;
+
+    transition: all 0.2s ease;
+}
+
+.modal-close:hover {
+    background: #eeeefe;
+
+    color: #6c63ff;
+}
+
+
+/* ========================================
+   MODAL FORM
+======================================== */
+
+.modal-box form {
+    padding: 24px;
+}
+
+
+/* ========================================
+   MODAL FOOTER
+======================================== */
+
+.modal-footer {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    padding-top: 10px;
+
+    border-top: 1px solid #ededf4;
+
+    margin-top: 10px;
+}
+
+/* ========================================
+   DELETE BUTTON
+======================================== */
+
+.btn-danger {
+    background: #ef4444;
+}
+
+.btn-danger:hover {
+    background: #dc2626;
+
+    box-shadow: 0 5px 12px rgba(239, 68, 68, 0.20);
+}
+
+/* ========================================
+   DELETE MODAL
+======================================== */
+
+.delete-modal-box {
+    width: 420px;
+    max-width: 100%;
+
+    background: white;
+
+    border-radius: 14px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.20);
+
+    animation: modalOpen 0.25s ease;
+}
+
+
+/* DELETE ICON */
+
+.delete-icon {
+    width: 55px;
+    height: 55px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #fef2f2;
+
+    color: #ef4444;
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+
+.delete-modal-box h2 {
+    color: #17172f;
+
+    font-size: 21px;
+
+    margin-bottom: 10px;
+}
+
+
+.delete-modal-box p {
+    color: #77778c;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+.delete-modal-box strong {
+    color: #17172f;
+}
+
+
+.delete-warning {
+    color: #ef4444 !important;
+
+    font-size: 13px !important;
+
+    margin-top: 5px;
+}
+
+
+.delete-modal-box .modal-footer {
+    justify-content: center;
+
+    border-top: none;
+
+    margin-top: 18px;
+
+    padding-top: 0;
+}
+
+/* ========================================
+   SECONDARY BUTTON
+======================================== */
+
+.btn-secondary {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.btn-secondary:hover {
+    background: #d1d5db;
+
+    color: #17172f;
+
+    box-shadow: none;
+}
+
+
+/* ========================================
+   STATUS
+======================================== */
+
+.status {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    background: #dcfce7;
+
+    color: #15803d;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   LOGOUT
+======================================== */
+
+.logout {
+    position: absolute;
+
+    bottom: 20px;
+
+    left: 15px;
+    right: 15px;
+}
+
+.logout button {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #ef4444;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: all 0.25s ease;
+}
+
+.logout button:hover {
+    background: #dc2626;
+
+    box-shadow: 0 5px 14px rgba(239, 68, 68, 0.25);
+}
+
+
+/* ========================================
+   FORM
+======================================== */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #33334d;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 11px 13px;
+
+    border: 1px solid #dcdce7;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    background: white;
+
+    color: #33334d;
+
+    font-size: 14px;
+
+    transition: all 0.2s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aaaabc;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #6c63ff;
+
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.10);
+}
+
+
+/* ========================================
+   TEXTAREA
+======================================== */
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+/* ========================================
+   VALIDATION ERROR
+======================================== */
+
+.error-message {
+    color: #dc2626;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+}
+
+
+/* ========================================
+   SUCCESS MESSAGE
+======================================== */
+
+.success-message {
+    background: #ecfdf5;
+
+    color: #047857;
+
+    border: 1px solid #a7f3d0;
+
+    padding: 12px 15px;
+
+    border-radius: 7px;
+
+    margin-bottom: 20px;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   ERROR BOX
+======================================== */
+
+.error-box {
+    background: #fef2f2;
+
+    color: #b91c1c;
+
+    border: 1px solid #fecaca;
+
+    padding: 12px 15px;
+
+    border-radius: 7px;
+
+    margin-bottom: 20px;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   ACTION BUTTONS
+======================================== */
+
+.action-buttons {
+    display: flex;
+
+    gap: 8px;
+
+    align-items: center;
+}
+
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.page-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   SMALL TEXT
+======================================== */
+
+.text-muted {
+    color: #85859a;
+    font-size: 13px;
+}
+
+
+/* ========================================
+   CARD ACCENT
+======================================== */
+
+.card:first-child {
+    border-top: 3px solid #6c63ff;
+}
+
+.card:nth-child(2) {
+    border-top: 3px solid #8b5cf6;
+}
+
+.card:nth-child(3) {
+    border-top: 3px solid #6366f1;
+}
+
+.card:nth-child(4) {
+    border-top: 3px solid #a855f7;
+}
+
+/* =====================================================
+   COURSE PAGE
+===================================================== */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    margin: 0;
+    color: #17172F;
+    font-size: 27px;
+}
+
+.page-header p {
+    margin-top: 6px;
+    color: #77778c;
+    font-size: 14px;
+}
+
+
+/* TABLE CARD */
+
+.table-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 8px 30px rgba(23, 23, 47, 0.07);
+}
+
+.table-card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.table-card-header h2 {
+    margin: 0;
+    color: #17172F;
+    font-size: 19px;
+}
+
+.table-card-header span {
+    display: block;
+    margin-top: 5px;
+    color: #8a8a9d;
+    font-size: 13px;
+}
+
+
+/* COURSE CODE */
+
+.course-code {
+    background: #f0efff;
+    color: #5548E8;
+    padding: 6px 10px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* ID */
+
+.id-badge {
+    color: #77778c;
+    font-weight: 600;
+}
+
+
+/* FEES */
+
+.course-fees {
+    color: #17172F;
+    font-weight: 700;
+}
+
+
+/* DESCRIPTION */
+
+.description-text {
+    color: #77778c;
+    font-size: 13px;
+}
+
+
+/* ACTION BUTTONS */
+
+.action-buttons {
+    display: flex;
+    gap: 7px;
+}
+
+
+/* BUTTON */
+
+.btn {
+    border: none;
+    border-radius: 8px;
+    padding: 9px 15px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #5548E8, #6C63FF);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(85, 72, 232, 0.25);
+}
+
+.btn-edit {
+    background: #f0efff;
+    color: #5548E8;
+}
+
+.btn-edit:hover {
+    background: #5548E8;
+    color: white;
+}
+
+.btn-danger {
+    background: #fff0f0;
+    color: #e5484d;
+}
+
+.btn-danger:hover {
+    background: #e5484d;
+    color: white;
+}
+
+.btn-secondary {
+    background: #eeeeF4;
+    color: #55556a;
+}
+
+.btn-secondary:hover {
+    background: #dedee8;
+}
+
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 17, 35, 0.60);
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    z-index: 9999;
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+
+/* MODAL BOX */
+
+.modal-box {
+    width: 650px;
+    max-width: 100%;
+
+    background: white;
+    border-radius: 18px;
+
+    padding: 28px;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+
+    animation: modalOpen 0.25s ease;
+}
+
+
+/* MODAL HEADER */
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    margin: 0;
+    color: #17172F;
+    font-size: 21px;
+}
+
+.modal-header p {
+    margin-top: 5px;
+    color: #88889b;
+    font-size: 13px;
+}
+
+
+/* CLOSE */
+
+.modal-close {
+    border: none;
+    background: #f1f1f6;
+
+    width: 34px;
+    height: 34px;
+
+    border-radius: 50%;
+
+    font-size: 23px;
+    color: #55556a;
+
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    background: #5548E8;
+    color: white;
+}
+
+
+/* FORM ROW */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+
+/* FORM GROUP */
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #34344d;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid #dedee8;
+
+    border-radius: 9px;
+
+    padding: 11px 13px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    color: #33334a;
+
+    background: #fafafe;
+
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #5548E8;
+
+    background: white;
+
+    box-shadow: 0 0 0 3px rgba(85, 72, 232, 0.08);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* MODAL FOOTER */
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+
+    border-top: 1px solid #eeeeF4;
+
+    padding-top: 18px;
+
+    margin-top: 8px;
+}
+
+
+/* =====================================================
+   DELETE MODAL
+===================================================== */
+
+.delete-modal-box {
+    width: 420px;
+    max-width: 100%;
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+
+    animation: modalOpen 0.25s ease;
+}
+
+.delete-icon {
+    width: 55px;
+    height: 55px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #fff0f0;
+
+    color: #e5484d;
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.delete-modal-box h2 {
+    color: #17172F;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.delete-modal-box p {
+    color: #77778c;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.delete-modal-box strong {
+    color: #17172F;
+}
+
+.delete-warning {
+    color: #e5484d !important;
+    font-size: 13px !important;
+}
+
+.delete-modal-box .modal-footer {
+    justify-content: center;
+    border-top: none;
+    margin-top: 18px;
+}
+
+
+/* ANIMATION */
+
+@keyframes modalOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(-15px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+/* =========================================================
+   FEES PAGE
+========================================================= */
+
+.student-name {
+    font-weight: 600;
+    color: #20203a;
+}
+
+.student-email {
+    display: block;
+    margin-top: 3px;
+    color: #8b8ba7;
+    font-size: 12px;
+}
+
+.course-name {
+    font-weight: 500;
+    color: #5548e8;
+}
+
+.fee-amount {
+    font-weight: 600;
+    color: #20203a;
+}
+
+.paid-amount {
+    font-weight: 600;
+    color: #1d9b63;
+}
+
+.pending-amount {
+    font-weight: 600;
+    color: #e08a00;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-paid {
+    background: #e8f8f0;
+    color: #168354;
+}
+
+.status-partial {
+    background: #fff5df;
+    color: #c57a00;
+}
+
+.status-pending {
+    background: #ffe9eb;
+    color: #d64250;
+}
+
+
+/* =========================================================
+   FEE MODAL
+========================================================= */
+
+.fee-modal-box {
+    width: 720px;
+    max-width: 95%;
+}
+
+
+/* =========================================================
+   READONLY INPUT
+========================================================= */
+
+.form-group input[readonly] {
+    background: #f4f5f9;
+    color: #666680;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   ALERT
+========================================================= */
+
+.alert-success {
+    background: #eaf9f1;
+    color: #16794e;
+    border: 1px solid #c9eedb;
+    padding: 13px 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.alert-error {
+    background: #fff0f1;
+    color: #c63c4a;
+    border: 1px solid #ffd1d5;
+    padding: 13px 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.alert-error ul {
+    margin: 7px 0 0 20px;
+    padding: 0;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.action-buttons {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+}
+
+.action-buttons .btn {
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+#feesTable {
+    width: 100% !important;
+}
+
+#feesTable th {
+    white-space: nowrap;
+}
+
+#feesTable td {
+    vertical-align: middle;
+}
+
+
+/* =========================================================
+   DELETE MODAL
+========================================================= */
+
+.delete-modal-box {
+    width: 430px;
+    max-width: 95%;
+    text-align: center;
+}
+
+.delete-modal-box .modal-footer {
+    justify-content: center;
+}
+
+.delete-icon {
+    width: 55px;
+    height: 55px;
+    margin: 5px auto 18px;
+    border-radius: 50%;
+    background: #ffe8eb;
+    color: #d64250;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.delete-warning {
+    color: #55556f;
+    line-height: 1.6;
+}
+
+.delete-warning strong {
+    color: #20203a;
+}
