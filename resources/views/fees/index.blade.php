@@ -879,7 +879,7 @@ document.addEventListener('DOMContentLoaded', function () {
         ],
 
         order: [
-            [0, 'desc']
+            [0, 'asc']
         ],
 
         columns: [

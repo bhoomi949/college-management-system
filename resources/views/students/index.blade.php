@@ -611,7 +611,7 @@ $(document).ready(function () {
 
         order: [
 
-            [0, 'desc']
+            [0, 'asc']
 
         ],
 
