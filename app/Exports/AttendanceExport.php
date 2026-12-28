@@ -16,7 +16,7 @@ class AttendanceExport implements FromArray, WithStyles, WithEvents
     public function array(): array
     {
         // Get all students
-        $students = Student::orderBy('first_name', 'asc')->get();
+        $students = Student::orderBy('last_name', 'asc')->get();
 
         // Get all attendance records
         $attendance = Attendance::orderBy('attendance_date', 'asc')->get();
@@ -62,7 +62,7 @@ class AttendanceExport implements FromArray, WithStyles, WithEvents
 
             $row = [];
 
-            $row[] = $student->first_name;
+            $row[] = $student->last_name;
 
             $totalDays = $dates->count();
             $presentDays = 0;
